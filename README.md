@@ -1,7 +1,11 @@
-# Hi, I'm Tilemachos
+Hi, I'm Tilemachos.
 
-**Data engineering · Data science · Mechanical engineering**
+**AI & Data engineer | Game Dev**
 
-I work on projects involving data analysis, engineering and software development.
+Think outside the box, explore, innovate. 
 
-My [repositories](https://github.com/RagDel?tab=repositories) contain individual projects, experiments and creative endeavors. Each project documents its own purpose, implementation and development process.
+My [repositories](https://github.com/RagDel?tab=repositories) contain individual projects, experiments and creative endeavors.
+
+Big projects under development! 
+
+For business inquiries, contact tilemaxostr@gmail.com
