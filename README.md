@@ -1,13 +1,7 @@
-Hi, I'm Tilemachos.
+_Think outside the box, explore, innovate. _
 
-**AI & Data engineer | Game Dev**
+[repositories](https://github.com/RagDel?tab=repositories) contain individual projects, experiments and creative endeavors.
 
-Think outside the box, explore, innovate. 
+My agent skills repository showcases a curated collection of skills I've built, adapted, and fine-tuned to extend the capabilities of Claude and Codex.
 
-My [repositories](https://github.com/RagDel?tab=repositories) contain individual projects, experiments and creative endeavors.
-
-My [agent skills](https://github.com/RagDel/agent-skills) repository contains a public selection of my custom skills for AI agents.
-
-Big projects under development! 
-
-For business inquiries, contact tilemaxostr@gmail.com
+Have a game, tool or agent workflow in mind? Let's build it: [tilemaxostr@gmail.com](mailto:tilemaxostr@gmail.com)
